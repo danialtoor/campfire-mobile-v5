@@ -1,3 +1,3 @@
-# campfire-mobile-v5
+# campfire-mobile-v6
 
-Campfire mobile language lab, V5 (static prototype).
+Campfire mobile language lab, V6 (static prototype).
